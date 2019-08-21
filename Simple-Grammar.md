@@ -1,1 +1,1 @@
-placeholder
+The simple grammar implementation can be used to check if any combination of words is a grammatical sentence (as long as it fits the simplification). English grammar has been reduced to a number of licensed constructions (cf. SimpleGrammar/fullListOfConstructions.txt for a list of all licensed constructions). Furthermore, no semantics or advanced features could be considered. Every word is solely represented by its part of speech. The reason behind this is the limitation of the maximal bytecode imposed by the compiler.
